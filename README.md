@@ -6,7 +6,7 @@
 <!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/Rexapple">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Erdem+%F0%9F%91%8B;IT+Operations+%40+R%26D+Center;Building+Emberbane+%F0%9F%94%A5;Playing+with+AI+agents+%F0%9F%A4%96" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Erdem+%F0%9F%91%8B;IT+Operations+%40+R%26D+Center;Exploring+game+dev+%F0%9F%8E%AE;Playing+with+AI+agents+%F0%9F%A4%96" alt="Typing SVG" />
   </a>
 </p>
 
@@ -20,7 +20,7 @@
 ### 🧑‍💻 About Me
 
 - 🛠️ IT operations — asset management & software license administration at an R&D center
-- 🎮 Developing **Emberbane**, my own game
+- 🎮 Learning game development
 - 🤖 Building **Atlas Daily**, an AI-powered strategy bot with the Anthropic API
 - 🌱 Always automating something
 
